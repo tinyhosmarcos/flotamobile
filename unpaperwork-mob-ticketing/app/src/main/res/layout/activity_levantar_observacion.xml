@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_petroperu">
+
+    <LinearLayout
+        tools:layout_editor_absoluteX="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/fondo_blanco"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:paddingLeft="5dp"
+        android:paddingRight="5dp">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textAlignment="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:text="Opciones"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/boton_guardar"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="match_parent"
+            android:layout_height="57dp"
+            android:layout_marginBottom="14dp"
+            android:text="Reporte preliminar"
+            app:backgroundTint="@color/petroperu"
+            app:cornerRadius="2dp"
+            app:icon="@drawable/ic_carga" />
+
+
+        <Button
+            android:id="@+id/boton_guardar"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="match_parent"
+            android:layout_height="57dp"
+            android:layout_marginBottom="14dp"
+            android:text="Visualizar"
+            app:backgroundTint="@color/petroperu"
+            app:cornerRadius="2dp"
+            app:icon="@drawable/ic_ojo" />
+
+        <Button
+            android:id="@+id/boton_guardar"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="match_parent"
+            android:layout_height="57dp"
+            android:layout_marginBottom="14dp"
+            android:text="Editar"
+            app:backgroundTint="@color/petroperu"
+            app:cornerRadius="2dp"
+            app:icon="@drawable/ic_editar" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

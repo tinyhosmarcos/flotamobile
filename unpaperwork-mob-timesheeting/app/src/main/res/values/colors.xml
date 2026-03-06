@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#c21b17</color>
+    <color name="purple_500">#c21b17</color>
+    <color name="purple_700">#c21b17</color>
+    <color name="teal_200">#c21b17</color>
+    <color name="teal_700">#c21b17</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="petroperu">#c21b17</color>
+    <color name="petroperu_dark">#5e0508</color>
+    <color name="petroperu_second">#00a8e1</color>
+    <color name="petroperu_third">#00b187</color>
+    <color name="white_two">#C2C2C2</color>
+    <color name="white_third">#e0e0e0</color>
+    <color name="black_two">#1b1b1b</color>
+
+    <color name="incidencia_trabajo">#dce6f1</color>
+    <color name="incidencia_descanso">#92d070</color>
+    <color name="incidencia_licencia">#366092</color>
+    <color name="incidencia_vacaciones">#ffff00</color>
+    <color name="incidencia_ind_cap">#e26b0a</color>
+    <color name="incidencia_des_med">#ffc000</color>
+    <color name="incidencia_retirado">#ff0000</color>
+
+</resources>

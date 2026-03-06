@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/carv_project"
+    android:layout_width="wrap_content"
+    android:layout_height="210dp"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    app:cardCornerRadius="5dp"
+    app:cardUseCompatPadding="true"
+    tools:ignore="MissingDefaultResource">
+
+    <LinearLayout
+        android:id="@+id/boxImage"
+        android:layout_width="wrap_content"
+        android:layout_height="205dp"
+        android:background="@android:color/transparent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+            <ImageView
+                android:id="@+id/imageEvidence"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:paddingLeft="2dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:paddingRight="2dp">
+
+            </ImageView>
+        <LinearLayout
+            android:background="@drawable/circle_background"
+            android:layout_marginEnd="10dp"
+            android:layout_alignParentEnd="true"
+            android:gravity="center"
+            android:layout_width="40dp"
+            android:layout_height="40dp">
+            <ImageView
+                android:layout_gravity="center"
+                android:id="@+id/deleteImage"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_baseline_remove_circle_outline_24"/>
+        </LinearLayout>
+        </RelativeLayout>
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>

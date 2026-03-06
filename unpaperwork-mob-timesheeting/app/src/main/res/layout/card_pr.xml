@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:animateLayoutChanges="true"
+    app:cardCornerRadius="2dp"
+    android:clickable="true"
+    android:id="@+id/card_pr"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardUseCompatPadding="true"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginBottom="10dp"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:orientation="vertical"
+                android:layout_weight="1">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:layout_marginTop="2dp"
+                    android:text="Nombres y apellidos"
+                    android:textAlignment="textEnd"
+                    android:textSize="16dp" />
+
+                <TextView
+                    android:id="@+id/txt_nombre"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start"
+                    android:layout_marginTop="2dp"
+                    android:layout_weight="1"
+                    android:text="Neil Yesikov Cuadros Miraval"
+                    android:textAlignment="textEnd"
+                    android:textColor="@color/black"
+                    android:textSize="20dp" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_margin="10dp"
+                app:srcCompat="@drawable/ic_usuario"
+                tools:ignore="VectorDrawableCompat"
+                app:tint="@color/petroperu" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/petroperu"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                app:srcCompat="@drawable/ic_empresa"
+                tools:ignore="VectorDrawableCompat" />
+            <TextView
+                android:layout_marginLeft="10dp"
+                android:textSize="16dp"
+                android:layout_marginTop="2dp"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="Empresa:"
+                android:layout_gravity="start"/>
+            <TextView
+                android:id="@+id/txt_empresa"
+                android:textSize="16dp"
+                android:layout_marginTop="2dp"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Connecttix"
+                android:layout_gravity="start"
+                android:textColor="@color/black"/>
+        </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="10dp"
+
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    app:srcCompat="@drawable/ic_info"
+                    tools:ignore="VectorDrawableCompat" />
+                <TextView
+                    android:layout_marginLeft="10dp"
+                    android:textSize="16dp"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="Puesto:"
+                    android:layout_gravity="start"/>
+                <TextView
+                    android:id="@+id/txt_puesto"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Programador Mobile"
+                    android:layout_gravity="start"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+
+
+        <!--<View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:background="@color/petroperu"/>-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    app:srcCompat="@drawable/ic_fecha"
+                    tools:ignore="VectorDrawableCompat" />
+                <TextView
+                    android:layout_marginLeft="10dp"
+                    android:textSize="16dp"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:text="Régimen:"
+                    android:layout_gravity="start"/>
+                <TextView
+                    android:id="@+id/txt_regimen"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="6x1"
+                    android:layout_gravity="start"
+                    android:textColor="@color/black"/>
+        </LinearLayout>
+
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

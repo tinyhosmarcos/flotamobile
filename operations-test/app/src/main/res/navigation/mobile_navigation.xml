@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_slope">
+
+    <fragment
+        android:id="@+id/navigation_slope"
+        android:name="com.example.shipmnet.views.fragments.SlopeFragment"
+        android:label="@string/slopes"
+        tools:layout="@layout/fragment_slope" />
+    <fragment
+        android:id="@+id/navigation_shipment"
+        android:name="com.example.shipmnet.views.fragments.ShipmentsFragment"
+        android:label="@string/main_shipments"
+        tools:layout="@layout/fragment_shipments" />
+    <fragment
+        android:id="@+id/navigation_reception_order"
+        android:name="com.example.shipmnet.views.fragments.ReceptionOrdersFragment"
+        android:label="@string/main_reception"
+        tools:layout="@layout/fragment_reception_orders" />
+</navigation>

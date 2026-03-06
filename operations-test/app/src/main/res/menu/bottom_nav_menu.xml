@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_slope"
+        android:icon="@drawable/ic_baseline_forum_24"
+        android:title="@string/slopes" />
+    <item
+        android:id="@+id/navigation_shipment"
+        android:icon="@drawable/ic_local_shipping_black_24dp"
+        android:title="@string/title_guias_remision" />
+    <item
+        android:id="@+id/navigation_reception_order"
+        android:icon="@drawable/ic_assignment_black_24dp"
+        android:title="@string/title_ordenes_recepcion" />
+
+</menu>
